@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Task 6</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        .input-field {
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        #para {
+            width: 25%;
+            display: inline-block;
+            vertical-align: middle;
+            padding: 15px;
+        }
+
+        #pic {
+            display: block;
+            max-width: 200px;
+        }
+
+        #search {
+            width: 35%;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 20px;
+            border: 1px solid #ccc;
+        }
+
+        .signup {
+            margin-top: 30px;
+            background: white;
+            padding: 20px;
+            width: 320px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        .signup input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 8px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+        .signup-btn {
+            width: 100%;
+            padding: 10px;
+            background: #1973e8;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .uber {
+            margin-top: 30px;
+            background: white;
+            padding: 20px;
+            width: 350px;
+            border: 1px solid #ddd;
+        }
+        .uber input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 8px;
+            background: #e5e5e5;
+            border: none;
+            box-sizing: border-box;
+        }
+        .uber button {
+            padding: 10px;
+            border: none;
+            margin-right: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <input type="text" placeholder="Name" class="input-field">
+    <input type="text" placeholder="Email" class="input-field">
+
+    <hr />
+
+    <p id="para">Thanks for chatting with our customer support. Would you like to take our quick survey?</p>
+    <button type="button">Yes</button>
+    <button type="button">No</button>
+
+    <hr />
+
+    <img src="c:\Users\Russ\Downloads\google.png" id="pic" alt="Logo">
+
+    <input type="search" name="google" id="search" placeholder="Search Google or Type a URL" />
+
+    <hr />
+
+    <h3>Sign Up Form</h3>
+    <div class="signup">
+        <input type="text" placeholder="First name">
+        <input type="text" placeholder="Last name">
+        <input type="email" placeholder="Email">
+        <button class="signup-btn">Sign Up</button>
+    </div>
+
+    <hr />
+
+    <div class="uber">
+        <h3>Request a ride now</h3>
+        <input type="text" placeholder="Enter pickup location">
+        <input type="text" placeholder="Enter destination">
+        <button>Request now</button>
+        <button>Schedule for later</button>
+    </div>
+
+</body>
+</html>
